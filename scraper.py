@@ -66,15 +66,15 @@ for table in tables:
         title = cols[0].get_text(strip=True)
         release_date = cols[1].get_text(strip=True) if len(cols) > 1 else ""
         genre = cols[2].get_text(strip=True) if len(cols) > 2 else ""
-        language = cols[3].get_text(strip=True) if len(cols) > 3 else ""
-        notes = cols[4].get_text(strip=True) if len(cols) > 4 else ""
+        runtime = cols[3].get_text(strip=True) if len(cols) > 3 else ""
+        language = cols[4].get_text(strip=True) if len(cols) > 4 else ""
 
         films.append({
             "Title": title,
             "Release Date": release_date,
             "Genre": genre,
-            "Language": language,
-            "Notes": notes
+            "Runtime": runtime,
+            "Language": language
         })
 
 # Save Netflix CSV
@@ -82,7 +82,7 @@ filename_films = f"data/netflix_films_{today}.csv"
 with open(filename_films, "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(
         f,
-        fieldnames=["Title", "Release Date", "Genre", "Language", "Notes"]
+        fieldnames=["Title", "Release Date", "Genre", "Runtime", "Language"]
     )
     writer.writeheader()
     writer.writerows(films)

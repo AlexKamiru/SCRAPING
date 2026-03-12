@@ -16,7 +16,7 @@ Extracted columns:
 - Change Over Previous Year (%)
 
 Output file:
-[text](data_generated_2026-03-12)
+[text](data/data_generated_2026-03-12.csv)
 
 
 ### 2. Netflix Original Films
@@ -32,7 +32,7 @@ Extracted columns:
 - Notes
 
 Output file:
-[text](netflix_films_2026-03-12.csv)
+[text](data/netflix_films_2026-03-12.csv)
 
 
 ## Technologies Used
